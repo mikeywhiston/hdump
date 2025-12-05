@@ -1,0 +1,16 @@
+x64/
+Debug/
+Release/
+build/
+out/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.suo
+*.user
+.vs
+*.userosscache
+*.filters
+*.sln.docstates
+.git
