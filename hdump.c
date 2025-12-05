@@ -1,65 +1,6 @@
 #include <stdio.h>
-#include <stdlib.h> // this is for atoi!
 #include <string.h>
 #include <ctype.h> // this is for isprint
-
-//int add(int num1, int num2) {
-//	return num1 + num2;
-//}
-//
-//int main(int argc, char *argv[]) {
-//	if (argc == 1) {
-//		printf("no arguments given.");
-//		return 1;
-//	}
-//
-//	int num1 = atoi(argv[1]);
-//	int num2 = atoi(argv[2]);
-//	int num3 = add(num1, num2);
-//	char string[12]; // 12 character string size
-//	snprintf(string, sizeof(string), "%d", num3);
-//	printf("%s\n", string);
-//
-//	return 0;
-//
-//}
-
-//int main() {
-//	int x = 42;
-//	int *ptr = &x;
-//	printf("x = %d\n", x);
-//	printf("ptr = %p\n", (void*)ptr);  // address of x
-//	printf("*ptr = %d\n", *ptr);       // value at address ptr
-//	*ptr = 100;                        // change x via pointer
-//	printf("x now = %d\n", x);
-//	printf("*ptr = %d\n", *ptr);
-//
-//
-//	return 0;
-//}
-
-//int main() {
-//	char x[6] = "hello";
-//	char *ptr = x;
-//
-//
-//	while (*ptr != '\0') { // make sure to only use the single quotes here as the null-terminator is a character
-//		printf("%c\n", *ptr);
-//		ptr++;
-//	}
-//}
-
-//int main() {
-//	char string[20] = "Hello Computing!";
-//	char* ptr = string; // create a pointer to the first character of string
-//	while (*ptr != '\0') { // check for null terminator (* to a pointer returns the value at the memory address)
-//		char total_length[90];
-//		snprintf(total_length, sizeof(total_length), "%p | %c (%d)\n", (void*)ptr, *ptr, (unsigned char)*ptr); // cast ptr to void pointer -> and use %p to format the memory address
-//		printf(total_length);
-//		ptr++;
-//	}
-//	return 0;
-//}
 
 void hdump(unsigned char data[]) {
 	for (size_t start_address = 0; start_address < strlen(data); start_address += 16) { // use size_t instead of int because we dont need signed ints
