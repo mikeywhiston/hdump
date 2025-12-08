@@ -8,7 +8,7 @@
 It was built in C in order to be fast and efficient for handling large files, and allowed me to use pointers and memory management techniques.
 
 ### CNO Importance
-Hex Dumps are important to the field of Computer Network Operations (CNO) for several reasons:
+This tool is important to the field of Computer Network Operations (CNO) for several reasons:
 - Hex dumps allow for CNO analysts to examine raw data packets; which are essential for analysing complex network hardware.
 - C is used because of its low-level capabilities, allowing for efficient memory management and fast dumping of data.
 
